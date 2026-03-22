@@ -1,0 +1,25 @@
+﻿# Dataset files (too large for GitHub)
+ds004504/derivatives/
+ds004504/*.tsv
+*.fdt
+*.set
+*.mat
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
